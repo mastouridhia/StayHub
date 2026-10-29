@@ -47,7 +47,7 @@ npm install
 ```
 
 3. Set up environment variables:
-   - Create a `.env` file in the root directory
+   - Copy `.env.example` to `.env` in the root directory
    - Add your Clerk publishable key:
    ```
    EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY=your_key_here
